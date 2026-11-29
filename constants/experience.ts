@@ -43,6 +43,7 @@ export const experiences: ExperienceItem[] = [
       "Collaboration",
       "Community Development",
     ],
+    certificateLink: "/certificates/GSSoC-2026-Certificate.pdf",
   },
   {
     id: "3",
@@ -61,13 +62,14 @@ export const experiences: ExperienceItem[] = [
       "TryHackMe",
       "Security Assessment",
     ],
+    certificateLink: "/certificates/Hackops%20Certification.jpeg",
   },
   {
     id: "4",
     role: "Computer Science Engineering Intern",
     company: "Chidhagni Group",
     location: "Hyderabad, India",
-    duration: "05/2025 — 06/2025",
+    duration: "04/29/2025 — 07/02/2025",
     responsibilities: [
       "Built frontend interfaces using React JS and modern UI practices.",
       "Worked on Software Development Life Cycle workflows.",
@@ -82,6 +84,7 @@ export const experiences: ExperienceItem[] = [
       "UI Design",
       "SDLC",
     ],
+    certificateLink: "/certificates/2501%20CCPL%20Internship%20Certificate%20Pravalika%20Poloju.pdf",
   },
   {
     id: "5",

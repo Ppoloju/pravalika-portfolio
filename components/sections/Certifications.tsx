@@ -13,7 +13,7 @@ import type { CertificationItem } from "@/types/certification";
 export function Certifications() {
   const newTabDescriptionId = useId();
   const certificationOrder: Record<string, number> = {
-    "HackOps Bootcamp": 0,
+    "HackOps Cybersecurity Bootcamp 2.0 Finalist": 0,
     "GSSOC '26": 1,
     "HTML & CSS Certification": 2,
     "AI Skills Fest 2026": 3,
@@ -36,9 +36,13 @@ export function Certifications() {
     "Everyday Excel Part 1": 20,
     "Quantitative Research Job Simulation": 21,
     "Software Engineering Job Simulation": 22,
-    "Tata Job Simulation": 23,
+    "GenAI Powered Data Analytics Job Simulation": 23,
     "Networking Basics": 24,
     "Exploring Networking with Cisco Packet Tracer": 25,
+    "Getting Started with Cisco Packet Tracer": 26,
+    "AI Fluency for Students": 27,
+    "MLH Hacktoberfest Hack Day Hyderabad": 28,
+    "Research Paper Publication": 29,
   };
 
   const orderedCertifications = [...certifications].sort(
