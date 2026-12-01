@@ -41,8 +41,9 @@ export function Certifications() {
     "Exploring Networking with Cisco Packet Tracer": 25,
     "Getting Started with Cisco Packet Tracer": 26,
     "AI Fluency for Students": 27,
-    "MLH Hacktoberfest Hack Day Hyderabad": 28,
-    "Research Paper Publication": 29,
+    "Claude Code 101": 28,
+    "MLH Hacktoberfest Hack Day Hyderabad": 29,
+    "Research Paper Publication": 30,
   };
 
   const orderedCertifications = [...certifications].sort(
